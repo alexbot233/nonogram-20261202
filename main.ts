@@ -713,7 +713,7 @@ function main(): void {
   const debug = process.env.NONO_DEBUG === '1';
   const ids = readdirSync(I).filter((n) => !n.startsWith('.')).sort();
 
-  let totalBudget = Number(process.env.NONO_BUDGET ?? '1200000');
+  let totalBudget = Number(process.env.NONO_BUDGET ?? '609700');
   for (let i = 0; i < ids.length; i++) {
     const id = ids[i]!;
     let text: string;
